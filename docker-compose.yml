@@ -5,9 +5,3 @@ services:
             - "80:80"
         volumes:
             - belajar_volume/index.html:/usr/share/nginx/html/index.html
-        healthcheck:
-            test: ["crul", "ping"]
-            interval: 30s
-            timeout: 30s
-            retries: 5
-            start_period: 30s
